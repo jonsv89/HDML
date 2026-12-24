@@ -1,0 +1,25 @@
+# source databases, comorbidity and summary statistics (see README, "Inputs")
+Data/*
+!Data/Transcriptomics_JSV/
+EHR/
+GWAS/
+Epidemiology/
+
+# generated files
+WorkFiles/
+Intermediate_data/
+Similarities/
+Networks/
+HDMLN/
+EpidemiologyOverlap/
+MultiplexAnalysis/
+Results/
+Summaries/
+Plots/
+out/
+err/
+*.Rdata
+*.RData
+*.rds
+.Rhistory
+.DS_Store
